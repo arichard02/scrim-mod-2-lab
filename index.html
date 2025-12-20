@@ -9,20 +9,98 @@
         
         <link rel="stylesheet" href="index.css">
     </head>
+
     <body class="contact-page">
-        <div id="main">
-            <!-- Form section -->
-            <div class="contact-form-section">
-                <form>
-                    <h2 class="contact-form-heading">Reach <span>Out</span></h2>
-                    <div class="contact-form-intro">Curious about something? Complete these fields and "get in touch", as you humans say. 🤙</div>
-                    <input class="contact-input" type="text" placeholder="Full name" />
-                    <input class="contact-input" type="text" placeholder="Email" />
-                    <textarea class="contact-textarea" rows="4" cols="50" placeholder="Your message..."></textarea>
-                    <button class="contact-submit-button" type="button" onclick="submitForm()">Done 🎉</button>
-                </form>
-                <img class="contact-image" src="images/connect.jpg" />
-            </div>
-        </div>
+     
+      <header>
+    <nav role="navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <main id="main">
+  
+    <section
+      class="contact-form-section"
+      aria-labelledby="contact-heading"
+    >
+
+      <form
+        aria-describedby="form-instructions form-status"
+        novalidate
+      >
+
+        <h1 id="contact-heading" class="contact-form-heading">
+          Reach <span>Out</span>
+        </h1>
+
+        <p id="form-instructions" class="contact-form-intro">
+          Complete the form below and we’ll get back to you as soon as possible.
+        </p>
+
+        <label for="name">Full Name</label>
+        <input
+          class="contact-input"
+          id="name"
+          type="text"
+          required placeholder="John Smith."
+        />
+      
+          <label for="email">Email Address</label>
+        <input
+          class="contact-input"
+          id="email"
+          type="email"
+          required  placeholder="john.smith@email.com."
+        />
+           
+                <label for="message">Message</label>
+        <textarea
+          class="contact-textarea"
+          id="message"
+          rows="4"
+          required placeholder="Your message goes here."
+        ></textarea>
+
+        <button
+          class="contact-submit-button"
+          type="submit"
+        >
+          Submit Your Form
+        </button>     
+      
+                     <p id="form-status" aria-live="polite"></p>
+
+                         <img
+        class="contact-image"
+        src="images/connect.jpg"
+        alt="A robot hand and a human hand reaching toward each other"
+      />
+              
+                  
+                  
+                   
+              </section>
+        </main>
+
+          <footer>
+    <p>&copy; 2025 Accessible Design Co.</p>
+  </footer>
+
+       
     </body>
 </html>
+
+
+
+
+
+
+
+
+
+
